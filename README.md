@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/granja.svg" width="100%" alt="Luisina Tagliani, Desarrollo Backend / Software Jr. Granja en pixel art que pasa del día a la noche">
+  <img src="./assets/granja.svg" width="100%" alt="Luisina Tagliani, Estudiante de Ingeniería Informática. Granja en pixel art que pasa del día a la noche">
 </p>
 
 <p align="center">
